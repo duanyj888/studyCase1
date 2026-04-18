@@ -1,2 +1,2 @@
 # studyCase1
-peosonal study case test 1
+peosonal study case test 01
