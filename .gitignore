@@ -1,0 +1,21 @@
+# Qt/qmake 构建产物
+*.pro.user
+*.pro.user.*
+Makefile
+Makefile.*
+debug/
+release/
+build/
+
+# 编译临时文件
+*.o
+*.obj
+*.moc
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+
+# 可执行文件和调试符号
+*.exe
+*.pdb
+*.ilk
